@@ -2,6 +2,7 @@
 ---
 
 @import "{{ 
+   {% raw %}
 /* ==========================================
    OPEN SOURCE ARCHITECTURE
    Visual Reference: Atlas of the Functional City
@@ -664,4 +665,6 @@ footer {
         gap: 25px;
     }
 }
+{% endraw %}
  }}";
+
